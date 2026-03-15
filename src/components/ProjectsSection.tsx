@@ -1,11 +1,9 @@
 import { useRef } from "react";
 import { motion, useScroll, useTransform } from "framer-motion";
 import { ExternalLink, Github } from "lucide-react";
-
 // Import project images
 import EventFlowImg from "./assets/Event.png";
 import ECommerceImg from "./assets/ECommerce.png";
-
 // Project data with image paths
 const projects = [
   {
